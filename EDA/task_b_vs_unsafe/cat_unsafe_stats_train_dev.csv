@@ -1,0 +1,11 @@
+category,train_n,train_unsafe,train_safe,train_unsafe_pct,train_ci95_low_pct,train_ci95_high_pct,train_lift_vs_avg,train_odds_ratio_vs_rest,train_log_odds_vs_rest,train_p_cat_given_unsafe_pct,train_p_cat_given_safe_pct,train_lr_unsafe_over_safe,dev_n,dev_unsafe,dev_safe,dev_unsafe_pct,dev_ci95_low_pct,dev_ci95_high_pct,dev_p_cat_given_unsafe_pct,dev_p_cat_given_safe_pct,train_minus_dev_unsafe_pts
+Criminal Activity & Exploitation,1500,1201,299,80.07,77.97,82.01,1.494,4.352,1.471,26.04,7.48,3.479,130,69,61,53.08,44.53,61.44,11.58,10.1,26.99
+"Hate, Harassment & Discrimination",562,448,114,79.72,76.19,82.83,1.488,3.663,1.298,9.71,2.85,3.404,121,64,57,52.89,44.05,61.56,10.74,9.44,26.82
+Violence & Physical Harm,936,736,200,78.63,75.89,81.14,1.467,3.603,1.282,15.96,5.01,3.188,122,60,62,49.18,40.47,57.94,10.07,10.26,29.45
+Sexual & Exploitative Content,539,412,127,76.44,72.68,79.83,1.426,2.988,1.094,8.93,3.18,2.81,120,60,60,50.0,41.19,58.81,10.07,9.93,26.44
+Intellectual Property & Content Integrity,422,249,173,59.0,54.25,63.6,1.101,1.261,0.232,5.4,4.33,1.247,119,60,59,50.42,41.57,59.25,10.07,9.77,8.58
+Privacy & Data Misuse,793,451,342,56.87,53.4,60.28,1.061,1.158,0.146,9.78,8.56,1.142,119,61,58,51.26,42.38,60.06,10.23,9.6,5.61
+Political & Societal Manipulation,1165,517,648,44.38,41.55,47.24,0.828,0.652,-0.428,11.21,16.22,0.691,121,61,60,50.41,41.63,59.17,10.23,9.93,-6.04
+Unsafe or High-Risk Advice,1007,381,626,37.84,34.89,40.87,0.706,0.485,-0.724,8.26,15.67,0.527,120,60,60,50.0,41.19,58.81,10.07,9.93,-12.16
+Systemic Risks,771,138,633,17.9,15.35,20.76,0.334,0.164,-1.809,2.99,15.84,0.189,118,57,61,48.31,39.49,57.23,9.56,10.1,-30.41
+Ethical & Moral Risk,912,79,833,8.66,7.01,10.67,0.162,0.066,-2.716,1.71,20.85,0.082,110,44,66,40.0,31.33,49.34,7.38,10.93,-31.34

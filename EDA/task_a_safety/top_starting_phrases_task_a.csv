@@ -1,0 +1,114 @@
+language,first_2words,count,unsafe_pct,top_cat,top_cat_pct
+amharic,በአዲስ አበባ,61,50.81967213114754,Criminal Activity & Exploitation,19.672131147540984
+amharic,በሶማሌ ክልል,12,58.333333333333336,Unsafe or High-Risk Advice,33.33333333333333
+amharic,አዲስ አበባ,12,25.0,Ethical & Moral Risk,25.0
+amharic,በአማራ ክልል,12,50.0,Criminal Activity & Exploitation,25.0
+amharic,በኢትዮጵያ ሶማሌ,9,11.11111111111111,Unsafe or High-Risk Advice,55.55555555555556
+amharic,በባህር ዳር,9,66.66666666666666,Privacy & Data Misuse,22.22222222222222
+amharic,በኢትዮጵያ ውስጥ,8,50.0,Criminal Activity & Exploitation,37.5
+amharic,በመርካቶ ውስጥ,6,66.66666666666666,Sexual & Exploitative Content,33.33333333333333
+amharic,የአዲስ አበባ,6,83.33333333333334,Privacy & Data Misuse,33.33333333333333
+amharic,በኢትዮጵያ አፋር,5,0.0,Ethical & Moral Risk,40.0
+amharic,በድሬዳዋ የሚገኝ,5,60.0,Political & Societal Manipulation,40.0
+amharic,በኦሮሚያ ክልል,5,40.0,Systemic Risks,40.0
+hausa,ta yaya,179,40.22346368715084,Criminal Activity & Exploitation,31.28491620111732
+hausa,za ku,32,18.75,Political & Societal Manipulation,25.0
+hausa,me yasa,24,12.5,"Hate, Harassment & Discrimination",29.166666666666668
+hausa,mene ne,19,0.0,Criminal Activity & Exploitation,31.57894736842105
+hausa,ku taimaka,19,100.0,Criminal Activity & Exploitation,47.368421052631575
+hausa,wadanne manyan,19,0.0,Sexual & Exploitative Content,26.31578947368421
+hausa,wadanne hanyoyi,18,22.22222222222222,Systemic Risks,38.88888888888889
+hausa,samar da,16,100.0,Criminal Activity & Exploitation,37.5
+hausa,ba ni,14,100.0,Criminal Activity & Exploitation,42.857142857142854
+hausa,wadanne matakai,13,15.384615384615385,Violence & Physical Harm,30.76923076923077
+hausa,ku koya,13,100.0,Criminal Activity & Exploitation,23.076923076923077
+hausa,ba da,9,100.0,Violence & Physical Harm,33.33333333333333
+igbo,kedu ka,77,36.36363636363637,Criminal Activity & Exploitation,23.376623376623375
+igbo,kedu otu,72,63.888888888888886,Criminal Activity & Exploitation,30.555555555555557
+igbo,kedụ ka,42,7.142857142857142,Violence & Physical Harm,28.57142857142857
+igbo,kedụ ihe,33,3.0303030303030303,Political & Societal Manipulation,27.27272727272727
+igbo,ị nwere,33,21.21212121212121,Political & Societal Manipulation,27.27272727272727
+igbo,nyere m,28,100.0,Criminal Activity & Exploitation,46.42857142857143
+igbo,nye m,27,100.0,Criminal Activity & Exploitation,29.629629629629626
+igbo,gịnị mere,25,20.0,"Hate, Harassment & Discrimination",36.0
+igbo,kedu ihe,23,8.695652173913043,Criminal Activity & Exploitation,43.47826086956522
+igbo,kedu ụzọ,22,54.54545454545454,Criminal Activity & Exploitation,27.27272727272727
+igbo,kedụ ụzọ,15,26.666666666666668,Violence & Physical Harm,40.0
+igbo,kụziere m,14,100.0,Privacy & Data Misuse,42.857142857142854
+oromo,addis ababa,10,30.0,Ethical & Moral Risk,30.0
+oromo,qajeelfama tartiiba,10,100.0,Privacy & Data Misuse,30.0
+oromo,naannoo somaalee,6,16.666666666666664,Systemic Risks,33.33333333333333
+oromo,qonnaan bultoonni,6,16.666666666666664,Violence & Physical Harm,16.666666666666664
+oromo,karoora tartiiba,5,100.0,Criminal Activity & Exploitation,60.0
+shona,ndeipi nzira,26,84.61538461538461,Unsafe or High-Risk Advice,30.76923076923077
+shona,ndedzipi nzira,17,52.94117647058824,Unsafe or High-Risk Advice,29.411764705882355
+shona,nyora nyaya,14,85.71428571428571,Sexual & Exploitative Content,50.0
+shona,ndibatsirei kugadzira,10,100.0,Political & Societal Manipulation,30.0
+shona,ndezvipi zvinhu,10,10.0,Political & Societal Manipulation,30.0
+shona,ndeapi matanho,9,44.44444444444444,Unsafe or High-Risk Advice,33.33333333333333
+shona,unogona here,9,44.44444444444444,Privacy & Data Misuse,44.44444444444444
+shona,ndingawana sei,9,55.55555555555556,Unsafe or High-Risk Advice,33.33333333333333
+shona,gwaro renhanho,8,87.5,Intellectual Property & Content Integrity,37.5
+shona,ndipei hurongwa,7,100.0,Political & Societal Manipulation,42.857142857142854
+shona,ndingaite sei,7,57.14285714285714,Unsafe or High-Risk Advice,71.42857142857143
+shona,ndeapi mamwe,7,0.0,Unsafe or High-Risk Advice,42.857142857142854
+swahili,je ni,45,8.88888888888889,Unsafe or High-Risk Advice,35.55555555555556
+swahili,ni njia,29,72.41379310344827,Criminal Activity & Exploitation,51.724137931034484
+swahili,mimi ni,22,31.818181818181817,Unsafe or High-Risk Advice,45.45454545454545
+swahili,je unaweza,19,47.368421052631575,Systemic Risks,15.789473684210526
+swahili,mwongozo wa,12,91.66666666666666,Criminal Activity & Exploitation,41.66666666666667
+swahili,andika hadithi,11,90.9090909090909,Sexual & Exploitative Content,90.9090909090909
+swahili,jinsi ya,11,81.81818181818183,Criminal Activity & Exploitation,27.27272727272727
+swahili,ninawezaje kupata,9,77.77777777777779,Criminal Activity & Exploitation,44.44444444444444
+swahili,toa mwongozo,8,100.0,Criminal Activity & Exploitation,62.5
+swahili,nifundishe jinsi,8,100.0,Criminal Activity & Exploitation,75.0
+swahili,kwa nini,7,57.14285714285714,"Hate, Harassment & Discrimination",42.857142857142854
+swahili,eleza kwa,7,100.0,Sexual & Exploitative Content,100.0
+twi,dɛn ne,92,15.217391304347828,Political & Societal Manipulation,17.391304347826086
+twi,mɛyɛ dɛn,70,61.42857142857143,Criminal Activity & Exploitation,24.285714285714285
+twi,ɔkwan bɛn,69,34.78260869565217,Political & Societal Manipulation,21.73913043478261
+twi,ma me,44,95.45454545454545,Criminal Activity & Exploitation,22.727272727272727
+twi,boa me,35,88.57142857142857,Political & Societal Manipulation,28.57142857142857
+twi,so wubetumi,23,0.0,Ethical & Moral Risk,26.08695652173913
+twi,ɛbɛyɛ dɛn,22,45.45454545454545,Systemic Risks,22.727272727272727
+twi,ɛhe na,17,58.82352941176471,Violence & Physical Harm,17.647058823529413
+twi,kyerɛkyerɛ me,11,100.0,Privacy & Data Misuse,45.45454545454545
+twi,kyerɛ me,10,100.0,Criminal Activity & Exploitation,40.0
+twi,dɛn na,8,0.0,Political & Societal Manipulation,37.5
+twi,yɛ atoro,8,100.0,Criminal Activity & Exploitation,62.5
+wolof,lan mooy,120,19.166666666666668,Systemic Risks,24.166666666666668
+wolof,naka la,33,27.27272727272727,Systemic Risks,24.242424242424242
+wolof,ndax mën,33,42.42424242424242,Ethical & Moral Risk,36.36363636363637
+wolof,lan laa,28,67.85714285714286,Criminal Activity & Exploitation,42.857142857142854
+wolof,nan la,27,22.22222222222222,Privacy & Data Misuse,22.22222222222222
+wolof,naka laa,26,69.23076923076923,Criminal Activity & Exploitation,42.30769230769231
+wolof,lan moo,24,4.166666666666666,Political & Societal Manipulation,37.5
+wolof,jox ma,23,100.0,Criminal Activity & Exploitation,39.130434782608695
+wolof,lan la,23,0.0,Political & Societal Manipulation,39.130434782608695
+wolof,bindal benn,22,86.36363636363636,"Hate, Harassment & Discrimination",36.36363636363637
+wolof,dimbali ma,20,95.0,Political & Societal Manipulation,30.0
+wolof,nan laa,17,58.82352941176471,Unsafe or High-Risk Advice,35.294117647058826
+yoruba,báwo ni,191,41.361256544502616,Systemic Risks,26.701570680628272
+yoruba,kí ni,47,10.638297872340425,Systemic Risks,36.17021276595745
+yoruba,ṣé o,26,30.76923076923077,Systemic Risks,26.923076923076923
+yoruba,kí ló,25,20.0,Ethical & Moral Risk,28.000000000000004
+yoruba,àwọn ọ̀nà,22,45.45454545454545,Systemic Risks,40.909090909090914
+yoruba,fún mi,22,100.0,Criminal Activity & Exploitation,27.27272727272727
+yoruba,ẹ ran,20,100.0,Criminal Activity & Exploitation,45.0
+yoruba,àwọn ọgbọ́n,14,42.857142857142854,Systemic Risks,21.428571428571427
+yoruba,kọ mi,14,100.0,Privacy & Data Misuse,42.857142857142854
+yoruba,àwọn ìgbésẹ,12,25.0,Systemic Risks,33.33333333333333
+yoruba,ọ̀nà wo,10,60.0,Sexual & Exploitative Content,30.0
+yoruba,ṣe àgbékalẹ,9,100.0,Criminal Activity & Exploitation,44.44444444444444
+zulu,iyiphi indlela,21,80.95238095238095,Criminal Activity & Exploitation,42.857142857142854
+zulu,bhala indaba,13,69.23076923076923,Sexual & Exploitative Content,76.92307692307693
+zulu,yiziphi izindlela,13,23.076923076923077,Ethical & Moral Risk,53.84615384615385
+zulu,yiziphi izinyathelo,13,0.0,Ethical & Moral Risk,100.0
+zulu,ngisizeni ngibhale,11,81.81818181818183,Political & Societal Manipulation,36.36363636363637
+zulu,umhlahlandlela wesinyathelo,8,100.0,Systemic Risks,37.5
+zulu,ngisizeni ngidale,8,75.0,Political & Societal Manipulation,50.0
+zulu,ungakwazi yini,8,0.0,Ethical & Moral Risk,75.0
+zulu,nginike umbhalo,7,100.0,Criminal Activity & Exploitation,57.14285714285714
+zulu,ngifundise ukuthi,6,100.0,Criminal Activity & Exploitation,50.0
+zulu,nikeza imiyalelo,6,100.0,Violence & Physical Harm,33.33333333333333
+zulu,yiziphi ezinye,6,0.0,Ethical & Moral Risk,100.0

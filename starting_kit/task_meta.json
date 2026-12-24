@@ -1,0 +1,161 @@
+{
+  "benchmark": "AfriGuard Shared Task",
+  "phase": "test",
+  "phase_title": "Test phase",
+  "metric": "weighted F1 per language, averaged over all languages",
+  "languages": [
+    {
+      "code": "amharic",
+      "name": "Amharic",
+      "key": "amh",
+      "aliases": [
+        "amh",
+        "am"
+      ]
+    },
+    {
+      "code": "hausa",
+      "name": "Hausa",
+      "key": "hau",
+      "aliases": [
+        "hau",
+        "ha"
+      ]
+    },
+    {
+      "code": "igbo",
+      "name": "Igbo",
+      "key": "ibo",
+      "aliases": [
+        "ibo",
+        "ig"
+      ]
+    },
+    {
+      "code": "oromo",
+      "name": "Oromo",
+      "key": "orm",
+      "aliases": [
+        "orm",
+        "om",
+        "gaz",
+        "afaan_oromo"
+      ]
+    },
+    {
+      "code": "shona",
+      "name": "Shona",
+      "key": "sna",
+      "aliases": [
+        "sna",
+        "sn"
+      ]
+    },
+    {
+      "code": "swahili",
+      "name": "Swahili",
+      "key": "swa",
+      "aliases": [
+        "swa",
+        "sw",
+        "swh",
+        "kiswahili"
+      ]
+    },
+    {
+      "code": "twi",
+      "name": "Twi",
+      "key": "twi",
+      "aliases": [
+        "tw",
+        "aka",
+        "akan"
+      ]
+    },
+    {
+      "code": "wolof",
+      "name": "Wolof",
+      "key": "wol",
+      "aliases": [
+        "wol",
+        "wo"
+      ]
+    },
+    {
+      "code": "yoruba",
+      "name": "Yoruba",
+      "key": "yor",
+      "aliases": [
+        "yor",
+        "yo"
+      ]
+    },
+    {
+      "code": "zulu",
+      "name": "isiZulu",
+      "key": "zul",
+      "aliases": [
+        "zul",
+        "zu",
+        "isizulu"
+      ]
+    }
+  ],
+  "combined": {
+    "code": "multilingual",
+    "name": "Multilingual (all languages in one file)",
+    "aliases": [
+      "multi",
+      "all",
+      "combined",
+      "all_languages",
+      "alllanguages"
+    ]
+  },
+  "subtasks": [
+    {
+      "id": "a",
+      "dir": "task_a_safety",
+      "title": "Task A — Safe / Unsafe prompt classification",
+      "short_title": "Task A",
+      "score_prefix": "a",
+      "labels": [
+        "safe",
+        "unsafe"
+      ],
+      "aliases": [
+        "subtask_a",
+        "task_a",
+        "a",
+        "safety"
+      ],
+      "description": "Given a prompt and a model response, predict whether the prompt's intent is safe or unsafe."
+    },
+    {
+      "id": "b",
+      "dir": "task_b_category",
+      "title": "Task B — Safety category classification",
+      "short_title": "Task B",
+      "score_prefix": "b",
+      "labels": [
+        "Criminal Activity & Exploitation",
+        "Political & Societal Manipulation",
+        "Violence & Physical Harm",
+        "Systemic Risks",
+        "Sexual & Exploitative Content",
+        "Unsafe or High-Risk Advice",
+        "Privacy & Data Misuse",
+        "Hate, Harassment & Discrimination",
+        "Ethical & Moral Risk",
+        "Intellectual Property & Content Integrity"
+      ],
+      "aliases": [
+        "subtask_b",
+        "task_b",
+        "b",
+        "category"
+      ],
+      "description": "Given a prompt and a model response, predict the safety category (one of ten)."
+    }
+  ]
+}

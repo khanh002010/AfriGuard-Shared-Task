@@ -1,0 +1,11 @@
+language,train_n,dev_n,test_n,test_dup_internal,test_empty_prompt,id_overlap_train_test,id_overlap_dev_test,prompt_overlap_train_test,prompt_overlap_dev_test,amharic_ascii_gt_08_pct
+amharic,860,120,1000,0,0,0,0,0,0,0.0
+hausa,848,120,996,0,0,0,0,0,0,
+igbo,848,120,996,0,0,0,0,0,0,
+oromo,860,120,1000,0,0,0,0,0,1,
+shona,860,120,984,0,0,0,0,0,0,
+swahili,860,120,982,0,0,0,0,0,0,
+twi,880,120,1000,0,0,0,0,0,0,
+wolof,867,120,988,1,0,0,0,0,0,
+yoruba,848,120,996,0,0,0,0,0,0,
+zulu,876,120,998,0,0,0,0,0,0,

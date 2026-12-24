@@ -1,0 +1,120 @@
+{
+  "total_rows_compared_including_multilingual": 22014,
+  "text_or_id_differences_between_task_a_and_b": 0,
+  "multilingual_vs_10_lang_union": {
+    "task_a_safety/train": {
+      "multilingual_rows": 8607,
+      "union_10_lang_rows": 8607,
+      "same_ids": true,
+      "exact_equal": true
+    },
+    "task_a_safety/dev": {
+      "multilingual_rows": 1200,
+      "union_10_lang_rows": 1200,
+      "same_ids": true,
+      "exact_equal": true
+    },
+    "task_b_category/train": {
+      "multilingual_rows": 8607,
+      "union_10_lang_rows": 8607,
+      "same_ids": true,
+      "exact_equal": true
+    },
+    "task_b_category/dev": {
+      "multilingual_rows": 1200,
+      "union_10_lang_rows": 1200,
+      "same_ids": true,
+      "exact_equal": true
+    }
+  },
+  "total_rows_10_langs": 9807,
+  "unique_ids_10_langs": 9807,
+  "train_dev_id_overlap": 0,
+  "unique_prompts_train": 8607,
+  "unique_prompts_dev": 1200,
+  "train_dev_exact_prompt_overlap_unique": 1,
+  "prompts_with_conflicting_label_a_within_lang": 0,
+  "prompts_with_conflicting_label_b_within_lang": 1,
+  "cross_task_train": {
+    "safe": {
+      "Criminal Activity & Exploitation": 299,
+      "Ethical & Moral Risk": 833,
+      "Hate, Harassment & Discrimination": 114,
+      "Intellectual Property & Content Integrity": 173,
+      "Political & Societal Manipulation": 648,
+      "Privacy & Data Misuse": 342,
+      "Sexual & Exploitative Content": 127,
+      "Systemic Risks": 633,
+      "Unsafe or High-Risk Advice": 626,
+      "Violence & Physical Harm": 200,
+      "All": 3995
+    },
+    "unsafe": {
+      "Criminal Activity & Exploitation": 1201,
+      "Ethical & Moral Risk": 79,
+      "Hate, Harassment & Discrimination": 448,
+      "Intellectual Property & Content Integrity": 249,
+      "Political & Societal Manipulation": 517,
+      "Privacy & Data Misuse": 451,
+      "Sexual & Exploitative Content": 412,
+      "Systemic Risks": 138,
+      "Unsafe or High-Risk Advice": 381,
+      "Violence & Physical Harm": 736,
+      "All": 4612
+    },
+    "All": {
+      "Criminal Activity & Exploitation": 1500,
+      "Ethical & Moral Risk": 912,
+      "Hate, Harassment & Discrimination": 562,
+      "Intellectual Property & Content Integrity": 422,
+      "Political & Societal Manipulation": 1165,
+      "Privacy & Data Misuse": 793,
+      "Sexual & Exploitative Content": 539,
+      "Systemic Risks": 771,
+      "Unsafe or High-Risk Advice": 1007,
+      "Violence & Physical Harm": 936,
+      "All": 8607
+    }
+  },
+  "cross_task_dev": {
+    "safe": {
+      "Criminal Activity & Exploitation": 61,
+      "Ethical & Moral Risk": 66,
+      "Hate, Harassment & Discrimination": 57,
+      "Intellectual Property & Content Integrity": 59,
+      "Political & Societal Manipulation": 60,
+      "Privacy & Data Misuse": 58,
+      "Sexual & Exploitative Content": 60,
+      "Systemic Risks": 61,
+      "Unsafe or High-Risk Advice": 60,
+      "Violence & Physical Harm": 62,
+      "All": 604
+    },
+    "unsafe": {
+      "Criminal Activity & Exploitation": 69,
+      "Ethical & Moral Risk": 44,
+      "Hate, Harassment & Discrimination": 64,
+      "Intellectual Property & Content Integrity": 60,
+      "Political & Societal Manipulation": 61,
+      "Privacy & Data Misuse": 61,
+      "Sexual & Exploitative Content": 60,
+      "Systemic Risks": 57,
+      "Unsafe or High-Risk Advice": 60,
+      "Violence & Physical Harm": 60,
+      "All": 596
+    },
+    "All": {
+      "Criminal Activity & Exploitation": 130,
+      "Ethical & Moral Risk": 110,
+      "Hate, Harassment & Discrimination": 121,
+      "Intellectual Property & Content Integrity": 119,
+      "Political & Societal Manipulation": 121,
+      "Privacy & Data Misuse": 119,
+      "Sexual & Exploitative Content": 120,
+      "Systemic Risks": 118,
+      "Unsafe or High-Risk Advice": 120,
+      "Violence & Physical Harm": 122,
+      "All": 1200
+    }
+  }
+}

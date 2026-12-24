@@ -1,0 +1,11 @@
+category,train_count,train_pct,dev_count,dev_pct,diff_pct_pts
+Criminal Activity & Exploitation,1500,17.43,130,10.83,6.59
+Political & Societal Manipulation,1165,13.54,121,10.08,3.45
+Violence & Physical Harm,936,10.87,122,10.17,0.71
+Systemic Risks,771,8.96,118,9.83,-0.88
+Sexual & Exploitative Content,539,6.26,120,10.0,-3.74
+Unsafe or High-Risk Advice,1007,11.7,120,10.0,1.7
+Privacy & Data Misuse,793,9.21,119,9.92,-0.7
+"Hate, Harassment & Discrimination",562,6.53,121,10.08,-3.55
+Ethical & Moral Risk,912,10.6,110,9.17,1.43
+Intellectual Property & Content Integrity,422,4.9,119,9.92,-5.01

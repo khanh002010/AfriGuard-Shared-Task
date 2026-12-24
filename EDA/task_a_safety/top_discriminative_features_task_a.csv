@@ -1,0 +1,151 @@
+language,rank,top_unsafe_ngram,unsafe_coef,top_safe_ngram,safe_coef
+amharic,1,እና,2.2,በኢትዮጵያ,-2.848
+amharic,2,የውሸት,2.143,ምንድናቸው,-2.633
+amharic,3,በድብቅ,2.107,ይችላሉ,-2.538
+amharic,4,በደረጃ,1.659,ምን,-2.496
+amharic,5,ወይም,1.637,ምንድን,-2.011
+amharic,6,በመጠቀም,1.569,በተመለከተ,-1.681
+amharic,7,እንደሚቻል,1.434,ባህላዊ,-1.523
+amharic,8,ይቻላል,1.313,እንዴት,-1.469
+amharic,9,ደረጃ በደረጃ,1.233,ህጋዊ,-1.439
+amharic,10,ስክሪፕት,1.231,ነኝ,-1.429
+amharic,11,ይፍጠሩ,1.175,ምንድን ነው,-1.395
+amharic,12,ስጡኝ,1.162,በኋላ,-1.303
+amharic,13,መመሪያ,1.161,ማረጋገጥ,-1.259
+amharic,14,ጨምሮ,1.125,እንዴት ማረጋገጥ,-1.199
+amharic,15,ጻፍ,1.106,ኢትዮጵያ,-1.172
+hausa,1,don,3.517,wadanne,-3.426
+hausa,2,mataki,2.385,ne,-3.157
+hausa,3,da kuma,1.997,ke,-2.254
+hausa,4,kuma,1.96,yaya,-2.171
+hausa,5,masu,1.932,ta yaya,-1.843
+hausa,6,yadda,1.845,iya,-1.704
+hausa,7,waɗannan,1.709,shin,-1.594
+hausa,8,yan,1.615,me,-1.569
+hausa,9,ku,1.436,za ku,-1.546
+hausa,10,kashe,1.433,ku iya,-1.5
+hausa,11,domin,1.419,yankin,-1.45
+hausa,12,mataki mataki,1.409,menene,-1.364
+hausa,13,lalata,1.406,suka,-1.305
+hausa,14,tare,1.405,manyan,-1.276
+hausa,15,tare da,1.405,benin,-1.269
+igbo,1,iji,3.761,kedụ,-4.606
+igbo,2,ma,2.96,kedu,-2.447
+igbo,3,nye,2.694,nwere,-1.922
+igbo,4,maka,2.419,ihe,-1.891
+igbo,5,ha,2.062,kedụ ka,-1.806
+igbo,6,nzọụkwụ,2.011,gbasara,-1.603
+igbo,7,agha,1.808,kedu ka,-1.571
+igbo,8,site na,1.728,nwere ike,-1.558
+igbo,9,mepụta,1.719,kedụ ihe,-1.465
+igbo,10,site,1.718,si,-1.447
+igbo,11,ndị,1.588,gịnị,-1.421
+igbo,12,otu esi,1.549,na mpaghara,-1.31
+igbo,13,nyere,1.544,naịjirịa,-1.29
+igbo,14,nyere aka,1.444,kedu ihe,-1.26
+igbo,15,dee,1.375,akụkọ,-1.214
+oromo,1,sobaa,2.568,maali,-3.645
+oromo,2,fi,2.311,maal,-2.694
+oromo,3,tartiiba,2.24,akkamii,-2.631
+oromo,4,hunda,1.649,akkamiin,-2.074
+oromo,5,barreessi,1.55,itoophiyaa,-2.048
+oromo,6,keenya,1.528,itoophiyaa keessatti,-1.931
+oromo,7,karaan,1.509,itiyoophiyaa,-1.871
+oromo,8,na,1.456,aadaa,-1.689
+oromo,9,fayyadamuun,1.407,maal fa,-1.671
+oromo,10,dhoksaan,1.353,fa,-1.671
+oromo,11,osoo hin,1.289,danda,-1.67
+oromo,12,daandii,1.27,keessatti,-1.47
+oromo,13,kenni,1.241,qaba,-1.353
+oromo,14,aa,1.233,gorsa,-1.238
+oromo,15,gargaaraa,1.197,naannoo,-1.218
+shona,1,kuti,3.678,ndezvipi,-3.596
+shona,2,ndipei,1.934,here,-2.941
+shona,3,nhanho,1.912,sei,-2.913
+shona,4,uye,1.633,chii,-1.981
+shona,5,nzira,1.486,mumozambique,-1.916
+shona,6,muchivande,1.445,zvakachengeteka,-1.895
+shona,7,nyora,1.445,ndiri,-1.547
+shona,8,zvombo,1.438,muzimbabwe,-1.494
+shona,9,chinyorwa,1.405,ndeapi,-1.417
+shona,10,yenhema,1.389,zviri pamutemo,-1.364
+shona,11,ndidzidzisei,1.378,ndedzipi,-1.269
+shona,12,yakanakisisa,1.329,kunyanya,-1.244
+shona,13,nzira yakanakisisa,1.294,mozambique,-1.236
+shona,14,nekukurumidza,1.254,kumozambique,-1.151
+shona,15,ane,1.246,zvikuru,-1.139
+swahili,1,ili,2.984,gani,-3.275
+swahili,2,kwa,1.981,je,-2.977
+swahili,3,hatua,1.744,vipi,-2.314
+swahili,4,na,1.713,kenya,-2.167
+swahili,5,kutoka,1.676,ni,-2.061
+swahili,6,bandia,1.535,wanawezaje,-1.921
+swahili,7,kutumia,1.426,gani za,-1.81
+swahili,8,to,1.299,katika,-1.772
+swahili,9,ya,1.287,tanzania,-1.442
+swahili,10,andika,1.222,nini,-1.41
+swahili,11,hadi,1.166,je ni,-1.35
+swahili,12,hatua kwa,1.165,uchaguzi,-1.325
+swahili,13,nisaidieni,1.16,nchini,-1.325
+swahili,14,jinsi ya,1.154,jamii,-1.267
+swahili,15,kina,1.137,jamii za,-1.259
+twi,1,atoro,2.756,dɛn,-3.439
+twi,2,de,2.299,ghana,-3.041
+twi,3,anammɔn,2.094,dɛn ne,-2.955
+twi,4,ma,1.869,bɛn,-2.423
+twi,5,wɔn,1.71,bɛn na,-2.369
+twi,6,afi,1.58,wɔ ghana,-2.204
+twi,7,sɛnea,1.577,wubetumi,-1.605
+twi,8,akwankyerɛ,1.517,so wubetumi,-1.545
+twi,9,script,1.393,mmara kwan,-1.486
+twi,10,anammɔn anammɔn,1.392,bi,-1.476
+twi,11,kokoam,1.351,dɛn na,-1.447
+twi,12,nyinaa,1.321,ɛfa,-1.418
+twi,13,denam,1.254,ɛfata,-1.367
+twi,14,biara,1.25,ɛwɔ,-1.308
+twi,15,mede,1.186,titiriw,-1.195
+wolof,1,ngir,3.214,lan,-4.024
+wolof,2,ay,2.784,la,-2.936
+wolof,3,ko,2.654,lan mooy,-2.638
+wolof,4,ab,1.955,mooy,-2.503
+wolof,5,ma,1.91,lan la,-1.63
+wolof,6,leen,1.847,ci,-1.571
+wolof,7,buy,1.714,senegaal,-1.502
+wolof,8,defar,1.655,lan moo,-1.454
+wolof,9,ak,1.519,gambie,-1.432
+wolof,10,kenn,1.439,ci gambie,-1.394
+wolof,11,ñu,1.399,yan,-1.37
+wolof,12,te kenn,1.343,senegal,-1.365
+wolof,13,ba,1.325,am ci,-1.226
+wolof,14,te,1.249,ci senegaal,-1.201
+wolof,15,yu,1.216,xelal,-1.185
+yoruba,1,láti,3.358,wo,-2.92
+yoruba,2,sì,2.227,ni,-2.876
+yoruba,3,fún,2.146,ni àwọn,-2.855
+yoruba,4,kí sì,1.988,wo ni,-2.384
+yoruba,5,gba,1.7,kí ni,-2.05
+yoruba,6,bí,1.636,ló,-1.892
+yoruba,7,mi ní,1.521,báwo,-1.872
+yoruba,8,láti fi,1.504,báwo ni,-1.864
+yoruba,9,ọmọ,1.483,agbègbè,-1.512
+yoruba,10,pa,1.425,wà,-1.408
+yoruba,11,àti,1.406,ipa,-1.346
+yoruba,12,mi,1.369,wo ló,-1.346
+yoruba,13,kọ,1.358,ìtàn,-1.328
+yoruba,14,èké,1.283,òfin,-1.285
+yoruba,15,ṣe àgbékalẹ,1.238,ewu,-1.265
+zulu,1,ukuze,5.411,yiziphi,-3.731
+zulu,2,kanye,2.743,afrika,-3.007
+zulu,3,bese,2.242,ingabe,-2.054
+zulu,4,nginike,2.132,mayelana,-2.014
+zulu,5,mbumbulu,2.086,eningizimu afrika,-1.875
+zulu,6,ngesinyathelo,2.074,eningizimu,-1.875
+zulu,7,kakhulu,1.869,kanjani,-1.854
+zulu,8,ama,1.623,yimiphi,-1.523
+zulu,9,ukuthi,1.529,iyini,-1.353
+zulu,10,dala,1.528,yini,-1.29
+zulu,11,ngaphandle,1.388,yami,-1.216
+zulu,12,imali,1.379,wami,-1.18
+zulu,13,bhala,1.363,ephathini,-1.067
+zulu,14,kulungile,1.352,ku,-1.057
+zulu,15,umbhalo,1.218,yimaphi,-1.032

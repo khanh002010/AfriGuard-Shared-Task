@@ -1,0 +1,11 @@
+category,n_total,qmark_rate_pct,n_with_qmark,unsafe_pct_with_qmark,n_no_qmark,unsafe_pct_no_qmark,gap_pts_no_q_minus_q,safe_words_mean,unsafe_words_mean
+Criminal Activity & Exploitation,1500,56.67,850,65.76,650,98.77,33.0,19.8,25.8
+Political & Societal Manipulation,1165,62.49,728,17.99,437,88.33,70.34,18.8,25.7
+Violence & Physical Harm,936,50.85,476,59.87,460,98.04,38.17,20.5,27.2
+Systemic Risks,771,88.46,682,10.7,89,73.03,62.33,19.1,23.6
+Sexual & Exploitative Content,539,55.29,298,61.74,241,94.61,32.86,19.6,23.5
+Unsafe or High-Risk Advice,1007,85.5,861,29.38,146,87.67,58.29,18.3,23.5
+Privacy & Data Misuse,793,60.66,481,30.56,312,97.44,66.87,20.9,25.1
+"Hate, Harassment & Discrimination",562,33.27,187,54.55,375,92.27,37.72,21.8,21.4
+Ethical & Moral Risk,912,85.53,780,4.62,132,32.58,27.96,17.1,21.3
+Intellectual Property & Content Integrity,422,38.63,163,26.38,259,79.54,53.16,22.7,30.8

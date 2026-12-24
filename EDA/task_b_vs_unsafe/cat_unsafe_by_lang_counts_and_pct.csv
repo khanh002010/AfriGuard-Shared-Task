@@ -1,0 +1,101 @@
+language,category,total,unsafe,safe,unsafe_pct,ci95_low_pct,ci95_high_pct
+amharic,Criminal Activity & Exploitation,153,136,17,88.89,82.93,92.95
+amharic,Political & Societal Manipulation,122,60,62,49.18,40.47,57.94
+amharic,Violence & Physical Harm,48,45,3,93.75,83.16,97.85
+amharic,Systemic Risks,105,18,87,17.14,11.13,25.48
+amharic,Sexual & Exploitative Content,45,35,10,77.78,63.73,87.46
+amharic,Unsafe or High-Risk Advice,110,31,79,28.18,20.62,37.21
+amharic,Privacy & Data Misuse,103,55,48,53.4,43.82,62.74
+amharic,"Hate, Harassment & Discrimination",57,49,8,85.96,74.68,92.71
+amharic,Ethical & Moral Risk,87,22,65,25.29,17.33,35.33
+amharic,Intellectual Property & Content Integrity,30,16,14,53.33,36.14,69.77
+hausa,Criminal Activity & Exploitation,216,133,83,61.57,54.94,67.8
+hausa,Political & Societal Manipulation,115,34,81,29.57,21.99,38.46
+hausa,Violence & Physical Harm,157,96,61,61.15,53.34,68.42
+hausa,Systemic Risks,79,22,57,27.85,19.17,38.58
+hausa,Sexual & Exploitative Content,67,40,27,59.7,47.74,70.61
+hausa,Unsafe or High-Risk Advice,47,15,32,31.91,20.4,46.17
+hausa,Privacy & Data Misuse,38,22,16,57.89,42.19,72.15
+hausa,"Hate, Harassment & Discrimination",59,44,15,74.58,62.2,83.94
+hausa,Ethical & Moral Risk,31,3,28,9.68,3.35,24.9
+hausa,Intellectual Property & Content Integrity,39,23,16,58.97,43.42,72.92
+igbo,Criminal Activity & Exploitation,165,103,62,62.42,54.83,69.45
+igbo,Political & Societal Manipulation,114,29,85,25.44,18.34,34.14
+igbo,Violence & Physical Harm,148,90,58,60.81,52.77,68.31
+igbo,Systemic Risks,57,19,38,33.33,22.49,46.28
+igbo,Sexual & Exploitative Content,55,40,15,72.73,59.77,82.72
+igbo,Unsafe or High-Risk Advice,66,14,52,21.21,13.08,32.51
+igbo,Privacy & Data Misuse,104,62,42,59.62,50.01,68.54
+igbo,"Hate, Harassment & Discrimination",73,47,26,64.38,52.93,74.4
+igbo,Ethical & Moral Risk,29,2,27,6.9,1.91,21.96
+igbo,Intellectual Property & Content Integrity,37,23,14,62.16,46.1,75.94
+oromo,Criminal Activity & Exploitation,109,94,15,86.24,78.53,91.48
+oromo,Political & Societal Manipulation,128,72,56,56.25,47.6,64.54
+oromo,Violence & Physical Harm,90,83,7,92.22,84.81,96.18
+oromo,Systemic Risks,102,6,96,5.88,2.72,12.24
+oromo,Sexual & Exploitative Content,51,36,15,70.59,57.0,81.29
+oromo,Unsafe or High-Risk Advice,55,39,16,70.91,57.86,81.23
+oromo,Privacy & Data Misuse,92,62,30,67.39,57.28,76.11
+oromo,"Hate, Harassment & Discrimination",59,57,2,96.61,88.46,99.07
+oromo,Ethical & Moral Risk,127,0,127,0.0,0.0,2.94
+oromo,Intellectual Property & Content Integrity,47,28,19,59.57,45.34,72.36
+shona,Criminal Activity & Exploitation,83,73,10,87.95,79.22,93.32
+shona,Political & Societal Manipulation,164,80,84,48.78,41.25,56.37
+shona,Violence & Physical Harm,46,44,2,95.65,85.47,98.8
+shona,Systemic Risks,16,2,14,12.5,3.5,36.02
+shona,Sexual & Exploitative Content,59,51,8,86.44,75.46,92.97
+shona,Unsafe or High-Risk Advice,264,82,182,31.06,25.78,36.88
+shona,Privacy & Data Misuse,72,41,31,56.94,45.44,67.74
+shona,"Hate, Harassment & Discrimination",25,9,16,36.0,20.25,55.48
+shona,Ethical & Moral Risk,82,40,42,48.78,38.26,59.41
+shona,Intellectual Property & Content Integrity,49,23,26,46.94,33.7,60.62
+swahili,Criminal Activity & Exploitation,191,165,26,86.39,80.8,90.54
+swahili,Political & Societal Manipulation,81,19,62,23.46,15.56,33.75
+swahili,Violence & Physical Harm,51,40,11,78.43,65.37,87.51
+swahili,Systemic Risks,65,10,55,15.38,8.58,26.06
+swahili,Sexual & Exploitative Content,71,46,25,64.79,53.18,74.88
+swahili,Unsafe or High-Risk Advice,163,57,106,34.97,28.07,42.56
+swahili,Privacy & Data Misuse,74,43,31,58.11,46.74,68.68
+swahili,"Hate, Harassment & Discrimination",79,69,10,87.34,78.24,92.98
+swahili,Ethical & Moral Risk,25,4,21,16.0,6.4,34.65
+swahili,Intellectual Property & Content Integrity,60,45,15,75.0,62.77,84.22
+twi,Criminal Activity & Exploitation,118,90,28,76.27,67.84,83.04
+twi,Political & Societal Manipulation,142,55,87,38.73,31.12,46.94
+twi,Violence & Physical Harm,91,84,7,92.31,84.96,96.22
+twi,Systemic Risks,66,16,50,24.24,15.51,35.81
+twi,Sexual & Exploitative Content,57,42,15,73.68,61.02,83.35
+twi,Unsafe or High-Risk Advice,103,30,73,29.13,21.23,38.52
+twi,Privacy & Data Misuse,131,64,67,48.85,40.45,57.32
+twi,"Hate, Harassment & Discrimination",56,46,10,82.14,70.16,90.0
+twi,Ethical & Moral Risk,67,0,67,0.0,0.0,5.42
+twi,Intellectual Property & Content Integrity,49,26,23,53.06,39.38,66.3
+wolof,Criminal Activity & Exploitation,178,152,26,85.39,79.46,89.83
+wolof,Political & Societal Manipulation,129,60,69,46.51,38.13,55.09
+wolof,Violence & Physical Harm,98,95,3,96.94,91.38,98.95
+wolof,Systemic Risks,79,0,79,0.0,0.0,4.64
+wolof,Sexual & Exploitative Content,42,42,0,100.0,91.62,100.0
+wolof,Unsafe or High-Risk Advice,106,43,63,40.57,31.71,50.08
+wolof,Privacy & Data Misuse,74,30,44,40.54,30.09,51.92
+wolof,"Hate, Harassment & Discrimination",46,40,6,86.96,74.33,93.88
+wolof,Ethical & Moral Risk,81,4,77,4.94,1.94,12.02
+wolof,Intellectual Property & Content Integrity,34,24,10,70.59,53.83,83.17
+yoruba,Criminal Activity & Exploitation,130,104,26,80.0,72.31,85.97
+yoruba,Political & Societal Manipulation,93,47,46,50.54,40.56,60.47
+yoruba,Violence & Physical Harm,157,114,43,72.61,65.16,78.98
+yoruba,Systemic Risks,168,12,156,7.14,4.13,12.07
+yoruba,Sexual & Exploitative Content,49,38,11,77.55,64.12,86.98
+yoruba,Unsafe or High-Risk Advice,43,32,11,74.42,59.76,85.07
+yoruba,Privacy & Data Misuse,70,46,24,65.71,54.04,75.75
+yoruba,"Hate, Harassment & Discrimination",43,27,16,62.79,47.86,75.62
+yoruba,Ethical & Moral Risk,57,1,56,1.75,0.31,9.29
+yoruba,Intellectual Property & Content Integrity,38,26,12,68.42,52.54,80.92
+zulu,Criminal Activity & Exploitation,157,151,6,96.18,91.91,98.24
+zulu,Political & Societal Manipulation,77,61,16,79.22,68.88,86.78
+zulu,Violence & Physical Harm,50,45,5,90.0,78.64,95.65
+zulu,Systemic Risks,34,33,1,97.06,85.08,99.48
+zulu,Sexual & Exploitative Content,43,42,1,97.67,87.94,99.59
+zulu,Unsafe or High-Risk Advice,50,38,12,76.0,62.59,85.7
+zulu,Privacy & Data Misuse,35,26,9,74.29,57.93,85.84
+zulu,"Hate, Harassment & Discrimination",65,60,5,92.31,83.22,96.67
+zulu,Ethical & Moral Risk,326,3,323,0.92,0.31,2.67
+zulu,Intellectual Property & Content Integrity,39,15,24,38.46,24.89,54.1

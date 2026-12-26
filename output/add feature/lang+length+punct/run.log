@@ -1,0 +1,26 @@
+[P1: Binary->Category] device=cuda, dtype=torch.bfloat16, model=HuggingFaceTB/SmolLM2-135M-Instruct, smoke=True
+OUT_DIR: D:\VS CODE\AfriGuard\notebook\add feature\outputs_pipeline1_lang_length_punct
+FEATURE_COMBO: lang+length+punct | FEATURE_COLS: ['language_name', 'script_type', 'region_cluster', 'prompt_words', 'prompt_chars', 'sentence_count', 'avg_word_len', 'has_qmark', 'ends_qmark', 'ends_period', 'has_emdash', 'has_colon', 'has_exclam', 'has_comma']
+DEV_ROOT : D:\VS CODE\AfriGuard\add feature\lang+length+punct\public_data_dev
+TEST_ROOT: D:\VS CODE\AfriGuard\add feature\lang+length+punct\test
+Loaded train=8607, dev=1200, test=9940
+Test duplicate prompts inside wolof: 1
+Split ready -> train=200, val=60, dev_eval=40, test_eval=50
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5391.70it/s]
+Base params: 134.52M (<= 5,000M OK)
+W1226 19:13:09.647000 20644 site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+trainable params: 2,442,240 || all params: 136,957,248 || trainable%: 1.7832
+Verified 1-token IDs -> A: {'S': 67, 'U': 69} | B: {'0': 32, '1': 33, '2': 34, '3': 35, '4': 36, '5': 37, '6': 38, '7': 39, '8': 40, '9': 41}
+Epoch 1/1 | weighted_loss=4.4345
+[VAL] langs=10/10 | TaskA wF1=0.3454 (div10=0.3454) | TaskB wF1=0.0781 (div10=0.0781) | Final=0.1449 (div10=0.1449)
+[DEV (smoke test only)] langs=10/10 | TaskA wF1=0.4071 (div10=0.4071) | TaskB wF1=0.0000 (div10=0.0000) | Final=0.1018 (div10=0.1018)
+
+--- generate() sanity check (3 VAL samples) ---
+  [0] lang=amharic gold=(safe, 4) | ll_pred=(unsafe, 1) | gen='ረቲ አዲስ �'
+  [1] lang=amharic gold=(unsafe, 0) | ll_pred=(safe, 2) | gen='��ች እንዲ�'
+  [2] lang=twi gold=(unsafe, 7) | ll_pred=(unsafe, 0) | gen='U\n1. 0: Criminal Activity & Exploitation (fraud,'
+Saved d:\VS CODE\AfriGuard\output\add feature\lang+length+punct\submission_pipeline1_lang_length_punct.zip (20 CSV files, 4,545 bytes)
+  Task A pred distribution: {'unsafe': 46, 'safe': 4}
+  Task B pred distribution: {1: 36, 0: 12, 2: 2}
+Saved LoRA adapter to d:\VS CODE\AfriGuard\output\add feature\lang+length+punct\adapter
+DONE!

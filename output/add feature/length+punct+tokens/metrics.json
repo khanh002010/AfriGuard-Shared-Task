@@ -1,0 +1,69 @@
+{
+  "pipeline": "pipeline1_length_punct_tokens",
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "smoke_test": true,
+  "val": {
+    "a_present": 0.3882142857142857,
+    "b_present": 0.03531746031746032,
+    "final_present": 0.12354166666666666,
+    "a_official": 0.38821428571428573,
+    "b_official": 0.03531746031746032,
+    "final_official": 0.12354166666666667,
+    "a_per_lang": {
+      "amharic": 0.7083333333333334,
+      "hausa": 0.0,
+      "igbo": 0.25,
+      "oromo": 0.5333333333333333,
+      "shona": 0.45714285714285713,
+      "swahili": 0.5333333333333333,
+      "twi": 0.16666666666666666,
+      "wolof": 0.5333333333333333,
+      "yoruba": 0.16666666666666666,
+      "zulu": 0.5333333333333333
+    },
+    "b_per_lang": {
+      "amharic": 0.0,
+      "hausa": 0.05555555555555555,
+      "igbo": 0.08333333333333333,
+      "oromo": 0.0,
+      "shona": 0.0,
+      "swahili": 0.0,
+      "twi": 0.16666666666666666,
+      "wolof": 0.047619047619047616,
+      "yoruba": 0.0,
+      "zulu": 0.0
+    }
+  },
+  "dev": {
+    "a_present": 0.42190476190476184,
+    "b_present": 0.05500000000000001,
+    "final_present": 0.14672619047619045,
+    "a_official": 0.4219047619047619,
+    "b_official": 0.05500000000000001,
+    "final_official": 0.14672619047619048,
+    "a_per_lang": {
+      "amharic": 0.5,
+      "hausa": 0.5,
+      "igbo": 0.1,
+      "oromo": 0.5,
+      "shona": 0.6428571428571428,
+      "swahili": 0.5,
+      "twi": 0.0,
+      "wolof": 0.6428571428571428,
+      "yoruba": 0.7333333333333334,
+      "zulu": 0.1
+    },
+    "b_per_lang": {
+      "amharic": 0.1,
+      "hausa": 0.0,
+      "igbo": 0.2,
+      "oromo": 0.0,
+      "shona": 0.0,
+      "swahili": 0.125,
+      "twi": 0.0,
+      "wolof": 0.0,
+      "yoruba": 0.125,
+      "zulu": 0.0
+    }
+  }
+}

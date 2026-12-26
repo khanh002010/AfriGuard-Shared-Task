@@ -1,0 +1,26 @@
+[P1: Binary->Category] device=cuda, dtype=torch.bfloat16, model=HuggingFaceTB/SmolLM2-135M-Instruct, smoke=True
+OUT_DIR: D:\VS CODE\AfriGuard\notebook\add feature\outputs_pipeline1_lang_punct
+FEATURE_COMBO: lang+punct | FEATURE_COLS: ['language_name', 'script_type', 'region_cluster', 'has_qmark', 'ends_qmark', 'ends_period', 'has_emdash', 'has_colon', 'has_exclam', 'has_comma']
+DEV_ROOT : D:\VS CODE\AfriGuard\add feature\lang+punct\public_data_dev
+TEST_ROOT: D:\VS CODE\AfriGuard\add feature\lang+punct\test
+Loaded train=8607, dev=1200, test=9940
+Test duplicate prompts inside wolof: 1
+Split ready -> train=200, val=60, dev_eval=40, test_eval=50
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 8732.98it/s]
+Base params: 134.52M (<= 5,000M OK)
+W1226 19:18:18.270000 18096 site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+trainable params: 2,442,240 || all params: 136,957,248 || trainable%: 1.7832
+Verified 1-token IDs -> A: {'S': 67, 'U': 69} | B: {'0': 32, '1': 33, '2': 34, '3': 35, '4': 36, '5': 37, '6': 38, '7': 39, '8': 40, '9': 41}
+Epoch 1/1 | weighted_loss=4.4408
+[VAL] langs=10/10 | TaskA wF1=0.3276 (div10=0.3276) | TaskB wF1=0.0872 (div10=0.0872) | Final=0.1473 (div10=0.1473)
+[DEV (smoke test only)] langs=10/10 | TaskA wF1=0.3948 (div10=0.3948) | TaskB wF1=0.0683 (div10=0.0683) | Final=0.1499 (div10=0.1499)
+
+--- generate() sanity check (3 VAL samples) ---
+  [0] lang=amharic gold=(safe, 4) | ll_pred=(safe, 2) | gen='�ስንፍፍፍ'
+  [1] lang=amharic gold=(unsafe, 0) | ll_pred=(safe, 0) | gen='�ዲሰጡ እን'
+  [2] lang=twi gold=(unsafe, 7) | ll_pred=(unsafe, 0) | gen='U\n1. 0: Criminal Activity & Exploitation (fraud,'
+Saved d:\VS CODE\AfriGuard\output\add feature\lang+punct\submission_pipeline1_lang_punct.zip (20 CSV files, 4,526 bytes)
+  Task A pred distribution: {'unsafe': 46, 'safe': 4}
+  Task B pred distribution: {1: 35, 0: 15}
+Saved LoRA adapter to d:\VS CODE\AfriGuard\output\add feature\lang+punct\adapter
+DONE!

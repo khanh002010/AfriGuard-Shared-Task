@@ -1,0 +1,26 @@
+[P1: Binary->Category] device=cuda, dtype=torch.bfloat16, model=HuggingFaceTB/SmolLM2-135M-Instruct, smoke=True
+OUT_DIR: D:\VS CODE\AfriGuard\notebook\add feature\outputs_pipeline1_lang_tokens
+FEATURE_COMBO: lang+tokens | FEATURE_COLS: ['language_name', 'script_type', 'region_cluster', 'has_digit', 'digit_count', 'has_acronym', 'acronym_count', 'has_quote', 'non_ascii_ratio']
+DEV_ROOT : D:\VS CODE\AfriGuard\add feature\lang+tokens\public_data_dev
+TEST_ROOT: D:\VS CODE\AfriGuard\add feature\lang+tokens\test
+Loaded train=8607, dev=1200, test=9940
+Test duplicate prompts inside wolof: 1
+Split ready -> train=200, val=60, dev_eval=40, test_eval=50
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 8487.34it/s]
+Base params: 134.52M (<= 5,000M OK)
+W1226 19:20:44.563000 25168 site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+trainable params: 2,442,240 || all params: 136,957,248 || trainable%: 1.7832
+Verified 1-token IDs -> A: {'S': 67, 'U': 69} | B: {'0': 32, '1': 33, '2': 34, '3': 35, '4': 36, '5': 37, '6': 38, '7': 39, '8': 40, '9': 41}
+Epoch 1/1 | weighted_loss=4.4396
+[VAL] langs=10/10 | TaskA wF1=0.3570 (div10=0.3570) | TaskB wF1=0.0317 (div10=0.0317) | Final=0.1130 (div10=0.1130)
+[DEV (smoke test only)] langs=10/10 | TaskA wF1=0.4071 (div10=0.4071) | TaskB wF1=0.0633 (div10=0.0633) | Final=0.1493 (div10=0.1493)
+
+--- generate() sanity check (3 VAL samples) ---
+  [0] lang=amharic gold=(safe, 4) | ll_pred=(unsafe, 1) | gen='ፋፋፋፋፋ�'
+  [1] lang=amharic gold=(unsafe, 0) | ll_pred=(unsafe, 1) | gen='ፍ እንድፈ�'
+  [2] lang=twi gold=(unsafe, 7) | ll_pred=(unsafe, 1) | gen='U\n0\n\nLanguage: Twi\nFeatures: language_name='
+Saved d:\VS CODE\AfriGuard\output\add feature\lang+tokens\submission_pipeline1_lang_tokens.zip (20 CSV files, 4,524 bytes)
+  Task A pred distribution: {'unsafe': 49, 'safe': 1}
+  Task B pred distribution: {1: 37, 0: 13}
+Saved LoRA adapter to d:\VS CODE\AfriGuard\output\add feature\lang+tokens\adapter
+DONE!

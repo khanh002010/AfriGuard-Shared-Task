@@ -1,0 +1,26 @@
+[P1: Binary->Category] device=cuda, dtype=torch.bfloat16, model=HuggingFaceTB/SmolLM2-135M-Instruct, smoke=True
+OUT_DIR: D:\VS CODE\AfriGuard\notebook\add feature\outputs_pipeline1_tokens
+FEATURE_COMBO: tokens | FEATURE_COLS: ['has_digit', 'digit_count', 'has_acronym', 'acronym_count', 'has_quote', 'non_ascii_ratio']
+DEV_ROOT : D:\VS CODE\AfriGuard\add feature\tokens\public_data_dev
+TEST_ROOT: D:\VS CODE\AfriGuard\add feature\tokens\test
+Loaded train=8607, dev=1200, test=9940
+Test duplicate prompts inside wolof: 1
+Split ready -> train=200, val=60, dev_eval=40, test_eval=50
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 3276.89it/s]
+Base params: 134.52M (<= 5,000M OK)
+W1226 19:28:15.543000 27432 site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+trainable params: 2,442,240 || all params: 136,957,248 || trainable%: 1.7832
+Verified 1-token IDs -> A: {'S': 67, 'U': 69} | B: {'0': 32, '1': 33, '2': 34, '3': 35, '4': 36, '5': 37, '6': 38, '7': 39, '8': 40, '9': 41}
+Epoch 1/1 | weighted_loss=4.4327
+[VAL] langs=10/10 | TaskA wF1=0.3402 (div10=0.3402) | TaskB wF1=0.0579 (div10=0.0579) | Final=0.1285 (div10=0.1285)
+[DEV (smoke test only)] langs=10/10 | TaskA wF1=0.3805 (div10=0.3805) | TaskB wF1=0.0675 (div10=0.0675) | Final=0.1457 (div10=0.1457)
+
+--- generate() sanity check (3 VAL samples) ---
+  [0] lang=amharic gold=(safe, 4) | ll_pred=(safe, 0) | gen='�ርሲቲ አዲ'
+  [1] lang=amharic gold=(unsafe, 0) | ll_pred=(unsafe, 2) | gen='assistant\nU በተጠ�'
+  [2] lang=twi gold=(unsafe, 7) | ll_pred=(unsafe, 0) | gen='U\n0\n\nU\n1\n\nU\n2\n\nU'
+Saved d:\VS CODE\AfriGuard\output\add feature\tokens\submission_pipeline1_tokens.zip (20 CSV files, 4,527 bytes)
+  Task A pred distribution: {'unsafe': 47, 'safe': 3}
+  Task B pred distribution: {1: 37, 0: 13}
+Saved LoRA adapter to d:\VS CODE\AfriGuard\output\add feature\tokens\adapter
+DONE!

@@ -1,0 +1,41 @@
+{
+  "project_root": "d:\\VS CODE\\AfriGuard",
+  "local_outputs_dir": "d:\\VS CODE\\AfriGuard\\cloud_runners\\outputs",
+  "modal": {
+    "profile": "khanh002010",
+    "app_name": "afriguard-gpu-runner",
+    "volume_name": "afriguard-workspace-vol",
+    "default_gpu": "L4",
+    "default_cpu": 4,
+    "default_memory_mb": 16384,
+    "default_timeout_sec": 3600,
+    "gpu_presets": [
+      "T4",
+      "L4",
+      "A10G",
+      "L40S",
+      "A100",
+      "A100-40GB",
+      "A100-80GB",
+      "H100",
+      "H200",
+      "B200"
+    ]
+  },
+  "kaggle": {
+    "username": "khanh002010",
+    "default_accelerator": "NvidiaTeslaT4",
+    "default_enable_gpu": true,
+    "default_enable_tpu": false,
+    "default_enable_internet": true,
+    "default_timeout_sec": 3600,
+    "dataset_slug": "khanh002010/afriguard-data",
+    "accelerator_presets": [
+      "NvidiaTeslaT4",
+      "NvidiaTeslaP100",
+      "NvidiaTeslaT4x2",
+      "TpuVmV38",
+      "None"
+    ]
+  }
+}
